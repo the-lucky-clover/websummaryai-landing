@@ -98,10 +98,11 @@ export function OnboardingModal({ isOpen, onClose, platform }: OnboardingModalPr
             transition={{ type: "spring", damping: 25, stiffness: 300 }}
             className="fixed inset-0 z-50 flex items-center justify-center p-6"
           >
-            <div className="relative w-full max-w-2xl bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 rounded-3xl border border-white/10 shadow-[0_0_50px_rgba(34,211,238,0.3)] overflow-hidden">
+            <div className="relative w-full max-w-2xl bg-linear-to-br from-gray-900 via-gray-800 to-gray-900 rounded-3xl border border-white/10 shadow-[0_0_50px_rgba(34,211,238,0.3)] overflow-hidden">
               {/* Close button */}
               <button
                 onClick={onClose}
+                aria-label="Close modal"
                 className="absolute top-6 right-6 p-2 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 transition-colors z-10"
               >
                 <XMarkIcon className="w-6 h-6 text-gray-400" />
@@ -116,7 +117,7 @@ export function OnboardingModal({ isOpen, onClose, platform }: OnboardingModalPr
                       key={index}
                       className={`h-1 flex-1 rounded-full transition-all duration-500 ${
                         index <= currentStep
-                          ? "bg-gradient-to-r from-cyan-400 to-purple-400"
+                          ? "bg-linear-to-r from-cyan-400 to-purple-400"
                           : "bg-white/10"
                       }`}
                     />
@@ -173,7 +174,7 @@ export function OnboardingModal({ isOpen, onClose, platform }: OnboardingModalPr
               </div>
 
               {/* Decorative elements */}
-              <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-400" />
+              <div className="absolute top-0 left-0 w-full h-1 bg-linear-to-r from-cyan-400 via-purple-400 to-pink-400" />
               <div className="absolute -top-40 -right-40 w-80 h-80 bg-purple-500/20 rounded-full blur-[100px]" />
               <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-cyan-500/20 rounded-full blur-[100px]" />
             </div>

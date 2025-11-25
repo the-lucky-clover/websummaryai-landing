@@ -40,7 +40,7 @@ export function BentoCard({
       }}
       className={cn(
         "group relative overflow-hidden rounded-3xl border border-white/10",
-        "bg-gradient-to-br from-white/5 via-white/10 to-white/5",
+        "bg-linear-to-br from-white/5 via-white/10 to-white/5",
         "backdrop-blur-xl transition-all duration-500",
         glowColors[glowColor as keyof typeof glowColors] || glowColors.cyan,
         className
@@ -51,10 +51,10 @@ export function BentoCard({
       }}
     >
       {/* Animated gradient overlay */}
-      <div className="absolute inset-0 bg-gradient-to-tr from-cyan-500/10 via-purple-500/10 to-pink-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+      <div className="absolute inset-0 bg-linear-to-tr from-cyan-500/10 via-purple-500/10 to-pink-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
       
       {/* Scanline effect */}
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-white/5 to-transparent animate-scan opacity-0 group-hover:opacity-100" />
+      <div className="absolute inset-0 bg-linear-to-b from-transparent via-white/5 to-transparent animate-scan opacity-0 group-hover:opacity-100" />
       
       {/* Content */}
       <div className="relative z-10 p-8">

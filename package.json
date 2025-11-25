@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "deploy:cloudflare": "npm run build && wrangler pages deploy .next --project-name=websummaryai"
+    "deploy:cloudflare": "npm run build && wrangler pages deploy ./out --project-name=websummaryai"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
